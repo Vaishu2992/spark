@@ -43,7 +43,7 @@ function Wish({ name }) {
         }}
       >
         <img
-          src="./images/s4.jpeg"
+          src="./images/sy2.jpeg"
           alt="left-decor"
           style={{
             flex: "0 0 auto",
@@ -96,12 +96,12 @@ function Wish({ name }) {
               textAlign: "left",
             }}
           >
-            Happy Birthday to my forever bestie! 🎉 From childhood till now, we’ve shared countless laughs, secrets, and memories that I’ll treasure for life. You’ve been my safe place, my partner in all the madness, and truly one of the most precious people in my world. As you step into this beautiful new chapter with your marriage ahead, I just want you to know that our bond is unshakable. Don’t forget me in all the new adventures, because I’ll always be here — cheering for you, supporting you, and loving you through every stage of life. Wishing you endless happiness, love, and success in this new journey and beyond. Cheers to you, to us, and to many more years of friendship! 💖✨
+            Happy Birthday, {name}! 🎂 Living with you has been a journey of laughter, growth, and countless memories. You’re not just my roommate—you’re my chosen family. From late‑night talks to endless laughs, you’ve made life brighter every single day. Wishing you a year filled with happiness, adventures, and dreams coming true ✨💖✨
           </p>
         </div>
 
         <img
-          src="./images/s3.jpeg"
+          src="./images/sy3.jpeg"
           alt="right-decor"
           style={{
             flex: "0 0 auto",
@@ -114,7 +114,7 @@ function Wish({ name }) {
           }}
         />
         <img
-          src="./images/s6.jpeg"
+          src="./images/sy4.jpeg"
           alt="extra-3"
           style={{
             width: "100%",
@@ -126,7 +126,7 @@ function Wish({ name }) {
           }}
         />
          <img
-          src="./images/s5.jpeg"
+          src="./images/sy5.jpeg"
           alt="extra-4"
           style={{
             width: "100%",
